@@ -1,0 +1,298 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    scroll-behavior:smooth;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,#140019,#25003d,#15001f);
+    color:white;
+}
+
+/* Barra */
+
+header{
+    position:fixed;
+    width:100%;
+    top:0;
+    left:0;
+    background:rgba(0,0,0,.35);
+    backdrop-filter:blur(12px);
+    z-index:999;
+}
+
+nav{
+    width:90%;
+    margin:auto;
+    height:80px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+nav h1{
+    color:#ff53c6;
+    text-shadow:0 0 20px #ff53c6;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+}
+
+nav ul li{
+    margin-left:25px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    transition:.3s;
+}
+
+nav a:hover{
+    color:#ff53c6;
+}
+
+/* Inicio */
+
+.hero{
+
+    min-height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    text-align:center;
+
+    background:
+    radial-gradient(circle,#ff009980,transparent 40%),
+    radial-gradient(circle at right,#6f00ff66,transparent 40%);
+
+}
+
+.hero h2{
+
+    font-size:70px;
+
+    color:#ff53c6;
+
+    text-shadow:0 0 30px #ff53c6;
+
+}
+
+.hero p{
+
+    margin:25px auto;
+
+    max-width:650px;
+
+    font-size:20px;
+
+}
+
+.boton{
+
+    display:inline-block;
+
+    margin-top:20px;
+
+    padding:15px 35px;
+
+    border-radius:50px;
+
+    background:#ff53c6;
+
+    color:white;
+
+    text-decoration:none;
+
+    transition:.4s;
+
+    box-shadow:0 0 20px #ff53c6;
+
+}
+
+.boton:hover{
+
+    transform:scale(1.08);
+
+    background:#7b2cff;
+
+}
+
+/* Secciones */
+
+section{
+
+    width:90%;
+
+    margin:auto;
+
+    padding:90px 0;
+
+}
+
+section h2{
+
+    text-align:center;
+
+    margin-bottom:50px;
+
+    color:#ff53c6;
+
+    font-size:42px;
+
+}
+
+/* Galería */
+
+.galeria{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+
+    gap:30px;
+
+}
+
+.card{
+    overflow:hidden;
+    border-radius:20px;
+    background:rgba(255,255,255,.08);
+    backdrop-filter:blur(15px);
+    transition:0.4s;
+    box-shadow:0 0 20px rgba(255,0,170,.3);
+    cursor:pointer;
+}
+
+.card:hover{
+    transform:translateY(-10px) scale(1.03);
+    box-shadow:0 0 30px #ff53c6;
+}
+
+.card img{
+    width:100%;
+    display:block;
+    transition:0.4s;
+}
+
+.card:hover img{
+    transform:scale(1.08);
+
+}
+
+/* Sobre */
+
+#sobre p{
+
+    max-width:800px;
+
+    margin:auto;
+
+    text-align:center;
+
+    line-height:2;
+
+    font-size:18px;
+
+}
+
+/* Contacto */
+
+#contacto{
+
+    text-align:center;
+
+}
+
+#contacto p{
+
+    font-size:22px;
+
+    line-height:2;
+
+}
+
+/* Celular */
+
+@media(max-width:768px){
+
+nav{
+
+flex-direction:column;
+
+height:auto;
+
+padding:20px;
+
+}
+
+nav ul{
+
+margin-top:20px;
+
+flex-wrap:wrap;
+
+justify-content:center;
+
+}
+
+.hero h2{
+
+font-size:45px;
+
+}
+
+.hero p{
+
+font-size:18px;
+
+}
+
+}
+.visor{
+    display:none;
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    background:rgba(0,0,0,.9);
+    justify-content:center;
+    align-items:center;
+    z-index:9999;
+}
+
+.visor img{
+    max-width:90%;
+    max-height:90%;
+    border-radius:15px;
+}
+
+#cerrar{
+    position:absolute;
+    top:20px;
+    right:35px;
+    font-size:45px;
+    color:white;
+    cursor:pointer;
+}
+#contacto a{
+    color:#ff53c6;
+    text-decoration:none;
+    font-size:22px;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+#contacto a:hover{
+    color:white;
+    text-shadow:0 0 15px #ff53c6;
+}
